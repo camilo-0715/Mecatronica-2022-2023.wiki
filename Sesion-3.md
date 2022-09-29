@@ -12,3 +12,7 @@ No es el mejor dibujo del mundo, pero no esta mal para ser un primer diseño :)
 Luego En casa he realizado alguno de los retos que se proponen para esta sesion. A continuación adjunto una imagen svg del primer reto, el cual era dibujar la cabeza de un robot
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e379e6c1298a2183bcf3cf3396a5c79320078604/sesion_3/robot.svg)
+
+Tambien realize la segunda tarea, En esta se pedía que la figura fuera simétrica por lo que cree unas lineas de guía arrastrando las reglas de los margenes para seguirlas y poder conseguir esa simetria
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ba8efb547110fc027cf2525e420b78fe828da065/sesion_3/Eslabon.svg)
