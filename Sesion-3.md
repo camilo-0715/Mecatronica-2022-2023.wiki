@@ -9,6 +9,6 @@ Al final de clase cuando ya le había cogido un poco el tranquillo a la aplicaci
 
 No es el mejor dibujo del mundo, pero no esta mal para ser un primer diseño :)
 
-Luego En casa he realizado alguno de los retos que se proponen para esta sesion.A continuación muestro una foto del primer reto, el cual era dibujar la cabeza de un robot
+Luego En casa he realizado alguno de los retos que se proponen para esta sesion. A continuación adjunto una imagen svg del primer reto, el cual era dibujar la cabeza de un robot
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e379e6c1298a2183bcf3cf3396a5c79320078604/sesion_3/robot.svg)
