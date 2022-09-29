@@ -13,7 +13,7 @@ La verdad que a lo largo de la carrera ya hemos realizado una gran cantidad de p
 En esta sesión hemos recibido una introducción al programa de diseño gráfico "inkscape" durante la hora de clase hemos prácticado con las herramientas básicas mientras el profesor nos iba explicando como funciona cada una.
 Al final de clase cuando ya le había cogido un poco el tranquillo a la aplicación, me aventure a hacer un diseño propio. Lo primero que se me ocurrio fue dibujar a "Patricio Estrella" el popular personaje de la serie "Bob Esponja" este fue el resultado:
 
-![]https://github.com/camilo-0715/Mecatronica-2022-2023/blob/main/sesion_3/patricio.svg
+![] https://github.com/camilo-0715/Mecatronica-2022-2023/blob/main/sesion_3/patricio.svg
 
 No es el mejor dibujo del mundo, pero no esta mal para ser un primer diseño :)
 
