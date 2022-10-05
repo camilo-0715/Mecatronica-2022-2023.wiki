@@ -1,5 +1,5 @@
 ***
-                                                           ### Sesión 4
+                                                          ### Sesión 4
 ***
 En esta sesión hemos seguido indagando un poco con la herramienta inkscape. hemos tenido una introducción al funcionamiento de las capaz y como utilizarlas para calcar imágenes y así conseguir diseños bonitos para nuestros proyectos.
 
