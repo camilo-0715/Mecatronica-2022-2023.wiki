@@ -1,1 +1,3 @@
-cdsc
+En esta sesión hemos seguido indagando un poco con la herramienta inkscape. hemos tenido una introducción al funcionamiento de las capaz y como utilizarlas para calcar imágenes y así conseguir diseños bonitos para nuestros proyectos.
+
+En la sesión de clase se nos dejo cierto tiempo para practicar con esta técnica y realizar un diseño propio. En mi caso para seguir con la corriente de la sesión anterior elegí realizar nuevamente un patricio estrella, así podía compara el diseño del calcado con el de la sesión anterior, obteniendo el siguiente resultado
