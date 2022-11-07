@@ -1,2 +1,6 @@
 En esta sesión estuvimos adentrandonos mas a fondo con las FPGAs. A lo largo se la sesión estuvimos viendo como ahorrar tiempo y trabajo al trabajar con buses en vez de conectar todas las entradas y salidas a mano
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/43432ab4eefd7638db876966ce733628bf7c0b2c/FPGAs/ejemplo_de_buses.png)
+
+Una vez ya entendiamos los buses, lo siguiente fue crear un pequeño "juego" utilizando solo el hardware de la FPGA en el que encendiamos y 
+apagabamos leds
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/bd8bf82e56eca76791da5a9a207fbfdd0857a7cb/FPGAs/ejemplo_juego.png)
