@@ -5,4 +5,4 @@ Una vez ya entendiamos los buses, lo siguiente fue crear un pequeño "juego" uti
 apagabamos leds
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/bd8bf82e56eca76791da5a9a207fbfdd0857a7cb/FPGAs/ejemplo_juego.png)
 
-Para finalizar aprendimos una tecnica muy utilazada en juegos retro para darle mas sensacion de velocidad a pantallas de resoluciomn reducida. consistia en crear un rango de resolucion virtual más amplio que el que realmene tenemos, trabajar allí y luego realizar un mapeqado para crear una correlación con nuestra pantalla de baja resolución
+Para finalizar aprendimos una tecnica muy utilazada en juegos retro para darle mas sensación de velocidad y aceleración a pantallas de resolución reducida. Consistia en crear un rango de resolución virtual más amplio que el que realmene tenemos, trabajar allí y luego realizar un mapeado para crear una correlación con nuestra pantalla de baja resolución
