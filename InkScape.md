@@ -14,6 +14,10 @@ Luego En casa he realizado alguno de los retos que se proponen para esta sesion.
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e379e6c1298a2183bcf3cf3396a5c79320078604/sesion_3/robot.svg)
 
 
+Tambien realize la segunda tarea, En esta se pedía que la figura fuera simétrica por lo que cree unas lineas de guía arrastrando las reglas de los margenes para seguirlas y poder conseguir esa simetria
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ba8efb547110fc027cf2525e420b78fe828da065/sesion_3/Eslabon.svg)
+
 
 ***
 ### Cuarta sesión de prácticas
@@ -27,8 +31,3 @@ En la sesión de clase se nos dejo cierto tiempo para practicar con esta técnic
 Aparte de este trabajo en clase, en casa también seguí prácticando con esta técnica y realize el reto propuesto en la documentación del profesor que consistia en calcar un robot peper, a continuación adjunto la imagen svg generada:
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/15ef11d41b1bf7b714e3ed6d986d608e9d99fcf8/sesion_4/peper.svg)
-
-
-Tambien realize la segunda tarea, En esta se pedía que la figura fuera simétrica por lo que cree unas lineas de guía arrastrando las reglas de los margenes para seguirlas y poder conseguir esa simetria
-
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ba8efb547110fc027cf2525e420b78fe828da065/sesion_3/Eslabon.svg)
