@@ -1,3 +1,5 @@
+# Trabajo de clase
+
 En esta sesión estuvimos adentrandonos mas a fondo con las FPGAs. A lo largo se la sesión estuvimos viendo como ahorrar tiempo y trabajo al trabajar con buses en vez de conectar todas las entradas y salidas a mano
 
 
