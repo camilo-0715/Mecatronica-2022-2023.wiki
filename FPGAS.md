@@ -15,3 +15,6 @@ Para finalizar aprendimos una tecnica muy utilazada en juegos retro para darle m
 En la siguiente sesion aprendimos como hacer contadores básicos, que usar con entradas que no vamos a usar y como implementar las entradas reset
 
 ![image](https://user-images.githubusercontent.com/78978326/201615666-65ab61c3-e59b-4dc7-8ed7-7af8da6a0941.png)
+
+# Trabajo individual
+
