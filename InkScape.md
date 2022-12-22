@@ -17,6 +17,8 @@ Lo primero que se me ocurrio fue dibujar a "Patricio Estrella" el popular person
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3f0a403bdb2224fdf64109763c7a4c28127033d5/sesion_3/patricio.svg)
 
 No es el mejor dibujo del mundo, pero no esta mal para ser un primer diseño :)
+
+
 No obstante estaba convencido de que podía hacerlo mejor así que me decidí a crear a patricio de nuevo pero esta vez utilizando la técnica de calcado ayudandome de una imagén sacada de internet. El resultado final fue muy bueno en mi opinión e infinitamente superior al anterior.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/2fe8f00611cf59923d16a2643fd698c19eca7a99/sesion_4/patricio_calcado.svg)
