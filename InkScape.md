@@ -45,6 +45,13 @@ para resolver este reto y conseguir que el eslabón fuera simétrico cree unas l
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ba8efb547110fc027cf2525e420b78fe828da065/sesion_3/Eslabon.svg)
 
+### Reto 4: Cadena cinemática
+Para este reto se nos proponía dibuja una cadena cinemática, compuesta por los eslabones del reto 3. Colocando el texto en una capa separada.
+Sin embargo como yo no realizé el reto 3 utilizé los eslabones del reto 2, utilizando la función "snap" y añadiendo el texto explicatico en otra capa, obtuve el siguiente resultado.
+
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/80f4c8646cb02708b2565dee0edc15a6df7f9867/inkscape/cadena_eslabones.svg)
+
 ### Reto 5: Calcando a Peper
 A pesar de que ya había experimentado con la técnica de calcado en clase, quise mejorar mi técnica realizando este reto, el cuál consistia en utilizar esta técnica para calcar una imagén del famoso robot "peper".
 Algunas zonas pequeñas con muchas curvas resultaron difíciles de calcar pero aún así creo que el resultado ha sido bastante fiel a la imagen original
