@@ -1,13 +1,20 @@
 
-# Sesiones de clase
+***
+# Sesiones de FreeCad
+***
 
+## Trabajo De Clase
 
-En estas sesiones nos hemos aventurado al mundo del diseño 3d de objetos.
-Primero hemos visto como configurar Freecad, una herramineta muy personalizable y con un montón de opciones para adecuarse a cada usuario. Una vez tenemos nuestro espacio de trabajo configurado lo siguiente fue una primera toma de contacto con el banco de trabajo part, probablemente uno de los más intuitivos de todos, modelamos figuras sencillas como cubos y ciñlindros y aprendimos a desplazarlos, cambiar su forma, tamaño etc.
+En estas sesiones nos hemos aventurado al mundo del diseño 3d de la mano de la herramienta FreeCad.
+Primero hemos visto como configurar Freecad, una herramineta muy personalizable y con un montón de opciones para adecuarse a cada usuario sin duda un software muy potente y encima de código libre!. Una vez teníamos nuestro espacio de trabajo configurado lo siguiente fue una primera toma de contacto con el banco de trabajo part, probablemente uno de los más intuitivos de todos, modelamos figuras sencillas como cubos y ciñlindros y aprendimos a desplazarlos, cambiar su forma, tamaño etc.
 
 ![image](https://user-images.githubusercontent.com/78978326/201620171-355659f5-798d-413d-8511-3b720f4496d2.png)
 
-Una vez teníamos dominado lo básico, era hora de adentrarse en el diseño de verdad, empezamos a experimentar con operaciones booleanas para unir objetos y crear cavidades y agujeros. Además también nos adentramos un poco más en los bancos de trabajo. Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicación.
+Una vez teníamos dominado lo básico, era hora de adentrarse en el diseño de verdad, empezamos a experimentar con operaciones booleanas para unir objetos y crear cavidades y agujeros. Además también nos adentramos un poco más en los bancos de trabajo explorando  los bancos de diseño de croquis como part desing o sketcher y en general empapandonos cada vez más y más de esta fantástica herramienta. 
+
+![image](https://user-images.githubusercontent.com/78978326/209230936-04d74b5f-a6ca-4cdb-8929-35ebc5da471b.png)
+
+Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicación a nuestro gusto y empezar a crear nuestros propios diseños con todo lo aprendido.
 
 # Trabajo individual
 
