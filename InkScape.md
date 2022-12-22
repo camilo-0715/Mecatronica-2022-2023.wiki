@@ -1,6 +1,6 @@
 
 ***
-### Tercera sesión de prácticas
+# Sesiones de InkScape
 ***
 
 ## Trabajo De Clase
@@ -22,26 +22,30 @@ Este diseño evidencia la potencia de la herramienta de calcado y los diseños t
 ## Trabajo En Casa
 Para el trabajo en casa y para practicar y coger soltura con InkScape he realizado alguno los retos que se proponen para esta sesion. 
 
-# Reto 1: Cabeza de un robot
+### Reto 1: Cabeza de un robot
 
 Para el primer reto se nos presentaba una imagén de la cabeza de un robot y se nos proponía dibujar una cabeza idéntica lo más parecida posible sin utilizar ninguna técnica de calcado. A continuación adjunto una imagén tanto de la cabeza original como de mi resultado.
 
 **Imagén original**
+
+
 ![image](https://user-images.githubusercontent.com/78978326/209221533-58c06195-827c-4192-83d5-001898894567.png)
 
 **Imagén creada por mi**
+
+
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e379e6c1298a2183bcf3cf3396a5c79320078604/sesion_3/robot.svg)
 
 yo creo que se ven bastante parecidas :)
 
-## Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 En este reto dibujar un eslabón cuya figura nos adjuntaban y además se pedía que este fuera simétrico.
 para resolver este reto y conseguir que el eslabón fuera simétrico cree unas lineas de guía arrastrando las reglas de los margenes. utilizando estas reglas de guía como ayuda logré que la figura fuera simétrica y obtener el resultado que se ve a continuación
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ba8efb547110fc027cf2525e420b78fe828da065/sesion_3/Eslabon.svg)
 
-## Reto 5: Calcando a Peper
+### Reto 5: Calcando a Peper
 A pesar de que ya había experimentado con la técnica de calcado en clase, quise mejorar mi técnica realizando este reto, el cuál consistia en utilizar esta técnica para calcar una imagén del famoso robot "peper".
 Algunas zonas pequeñas con muchas curvas resultaron difíciles de calcar pero aún así creo que el resultado ha sido bastante fiel a la imagen original
 
