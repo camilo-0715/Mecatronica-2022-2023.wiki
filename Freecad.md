@@ -18,21 +18,21 @@ Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicaci
 
 ## Trabajo individual
 
-## Reto 1: Vistas
+### Reto 1: Vistas
 
-## Reto 2: Traslaciones y rotaciones
+### Reto 2: Traslaciones y rotaciones
 
-## Reto 3: Pieza de mecano
+### Reto 3: Pieza de mecano
 
-## Reto 4: Portapendrives
+### Reto 4: Portapendrives
 
-## Reto 5: Castillo
+### Reto 5: Castillo
 
-## Reto 6: Anillo osito
+### Reto 6: Anillo osito
 
-## Reto 7: Anillo de diablillo
+### Reto 7: Anillo de diablillo
 
-## Reto 8: Pieza retro: marcianito del space invaders
+### Reto 8: Pieza retro: marcianito del space invaders
 
 
 En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyecto.
