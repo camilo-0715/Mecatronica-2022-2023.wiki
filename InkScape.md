@@ -5,7 +5,7 @@
 
 ## Trabajo De Clase
 
-En estas dos sesiones de clase hemos recibido una introducción a las imagenes vecoriales y como en estas sin importar el zoom que le hagas a una imagen, nunca verás la imagén pixelada. El resto del tiempo lo hemo dedicado a aprender a utilizar el programa de diseño gráfico "inkscape" hemos empezado con las herramientas básicas y poco a poco hemos ido profundizando mas en esta aplicación aprendiendo, cómo hacer figuras geometrícas básicas, como utilizar las capas para calcar objetos y añadir información y en general como generar dibujos únicos y originales para usar en nuestros proyectos.
+En estas dos sesiones de clase primero hemos recibido una introducción a las imagenes vecoriales y como en estas sin importar el zoom que le hagas a una imagen, nunca verás la imagén pixelada. El resto del tiempo lo hemos dedicado a aprender a utilizar el programa de diseño gráfico "inkscape" y generar con este estas mismas imágenes vectoriales. Hemos empezado con las herramientas básicas y poco a poco hemos ido profundizando mas en esta aplicación aprendiendo, cómo hacer figuras geometrícas básicas, como utilizar las capas para calcar objetos y añadir información y en general como generar dibujos únicos y originales para usar en nuestros proyectos.
 
 Para empezar a soltarme un poco con la aplicación empezé generando varias figuras geometricas, uniendolas entre si, creando formas un poco absurdas pero que me ayudaban a entender como funcionaba la aplicación, a continuaciones adjunto una de mis creaciones dignas del más puro estilo cubista de Picasso.
 
