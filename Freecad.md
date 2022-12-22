@@ -16,19 +16,19 @@ Una vez teníamos dominado lo básico, era hora de adentrarse en el diseño de v
 
 Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicación a nuestro gusto y empezar a crear nuestros propios diseños con todo lo aprendido.
 
-# Trabajo individual
+## Trabajo individual
 
-# Reto 1: Vistas
+## Reto 1: Vistas
 
-# Reto 2: Traslaciones y rotaciones
+## Reto 2: Traslaciones y rotaciones
 
-# Reto 3: Pieza de mecano
+## Reto 3: Pieza de mecano
 
-# Reto 4: Portapendrives
+## Reto 4: Portapendrives
 
-# Reto 5: Castillo
+## Reto 5: Castillo
 
-# Reto 6: Anillo osito
+## Reto 6: Anillo osito
 
 Reto 7: Anillo de diablillo
 
