@@ -7,7 +7,7 @@
 
 En estas dos sesiones de clase hemos recibido una introducción a las imagenes vecoriales y como en estas sin importar el zoom que le hagas a una imagen, nunca verás la imagén pixelada. El resto del tiempo lo hemo dedicado a aprender a utilizar el programa de diseño gráfico "inkscape" hemos empezado con las herramientas básicas y poco a poco hemos ido profundizando mas en esta aplicación aprendiendo, cómo hacer figuras geometrícas básicas, como utilizar las capas para calcar objetos y añadir información y en general como generar dibujos únicos y originales para usar en nuestros proyectos.
 
-Para empezar a soltarme un poco con la aplicación empeze creando varias figuras geometricas, uniendolas entre si, creando formas un poco absurdas pero que me ayudaban a entender como funcionaba la aplicación en general, a continuaciones adjunto una de mis creaciones dignas del más puro estilo cubista de Picasso.
+Para empezar a soltarme un poco con la aplicación empezé generando varias figuras geometricas, uniendolas entre si, creando formas un poco absurdas pero que me ayudaban a entender como funcionaba la aplicación, a continuaciones adjunto una de mis creaciones dignas del más puro estilo cubista de Picasso.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/80f4c8646cb02708b2565dee0edc15a6df7f9867/inkscape/clase.svg)
 
