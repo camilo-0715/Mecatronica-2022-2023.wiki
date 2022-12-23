@@ -101,18 +101,51 @@ En este reto, crearemos un mecanismo muy simple, controlaremos un LED conun puls
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_4_code.jpeg)
 
-En el siguiente video se puede comprobar como al cargar este código en la alahambra II tenemos el resultado pedido.
+En el siguiente GIF se puede comprobar como al cargar este código en la alahambra II tenemos el resultado pedido.
 
-<iframe width="600" height = "420"
-src="https://youtu.be/U5rc3Hl0v6s">
-</iframe>
-
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ccb40ef305f4deadec16eb1284285854830b9e33/FPGAs/domador_de_bits/Reto_4_demo_AdobeExpress.gif)
 
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
+Para este reto simplemente duplicamos el circuito anterior creando otro circuito en paralelo en el cual seleccionamos el otro pulsador (SW2) como entrada y cualquier otro led como salida para que cada pulsador controle un LED.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_5_code.jpeg)
+
+En el Gif de a continuación se puede comprobar como este código cargado en la alhambra funciona perfectamente.
+
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ccb40ef305f4deadec16eb1284285854830b9e33/FPGAs/domador_de_bits/Reto_5_demo_AdobeExpress.gif)
+
 ### Reto 6: Pulsador invertido
+Para este reto copiaremos el código del reto 4 pero ahora incluiremos una puerta NOT para que el comportamiento sea completamente el contrario (cuando apretamos el pulsador el LED se apaga y cuando lo soltamos se enciende).
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_6_code.jpeg)
+
+A continuación se puede ver el funcionamiento del código en un nuevo GIF
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ccb40ef305f4deadec16eb1284285854830b9e33/FPGAs/domador_de_bits/Reto_6_demo_AdobeExpress.gif)
+
+En la segunda parte de este apartado se nos pide que conectemos otro LED sin la puerta NOT para comparar, así añadimos un circuito en paralelo con estas características.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_6_code_2.jpeg)
+
+Cargamos este código en nuestra FPGA y comprobamos el funcionamiento de ambos circuitos
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ccb40ef305f4deadec16eb1284285854830b9e33/FPGAs/domador_de_bits/Reto_6_demo_2AdobeExpress.gif)
 
 ### Reto 7: Dos LEDs en oposición de fase
+
+En este ejercicio partiremos del código del ejercicio anterior. Pero antes de pasar la puerta NOT sacaremos una conexión del pulsador la cuál llevaremos a otro LED de esta manera en todo momento uno de los dos LEDs tendrá una señal a 1 independientemente que estemos apretando el pulsador o no de y por lo tanto siempre habrá uno de los LEDs encendidos apretemos o no el pulsador
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_6_code.jpeg)
+
+Como vemos a continuación, tenemos un comportamiento sin fisuras
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/ccb40ef305f4deadec16eb1284285854830b9e33/FPGAs/domador_de_bits/Reto_7_demo_AdobeExpress.gif)
+
+En la segunda parte de este reto nos proponen que con un único pulsador hacer que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo. Este código simplemente es ampliar el código del primer apartado conectando todos los LEDS al pulsador y conectando con la puerta NOT los LEDs impares.
+
+
 
 ### Reto 8: Dos leds y dos pulsadores en buses
 
