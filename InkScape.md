@@ -1,9 +1,8 @@
 
-***
-# Sesiones de InkScape
-***
 
-## Trabajo De Clase
+***
+# Trabajo De Clase
+***
 
 En estas dos sesiones de clase primero hemos recibido una introducción a las imagenes vecoriales y como en estas sin importar el zoom que le hagas a una imagen, nunca verás la imagén pixelada. El resto del tiempo lo hemos dedicado a aprender a utilizar el programa de diseño gráfico "inkscape" y generar con este estas mismas imágenes vectoriales. Hemos empezado con las herramientas básicas y poco a poco hemos ido profundizando mas en esta aplicación aprendiendo, cómo hacer figuras geometrícas básicas, como utilizar las capas para calcar objetos y añadir información y en general como generar dibujos únicos y originales para usar en nuestros proyectos.
 
@@ -25,7 +24,10 @@ No obstante estaba convencido de que podía hacerlo mejor así que me decidí a 
 
 Este diseño evidencia la potencia de la herramienta de calcado y los diseños tan bonitos que podemos crear con ellos
 
-## Trabajo En Casa
+***
+# Trabajo En Casa
+***
+
 Para el trabajo en casa y para practicar y coger soltura con InkScape he realizado alguno los retos que se proponen para esta sesion. 
 
 ### Reto 1: Cabeza de un robot
