@@ -43,6 +43,9 @@ A continuación se muestra como el LED de la fpga se enciende
 
 ### Reto 2: Encender dos LEDs
 
+Este reto consta de tres partes, en la primera 
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_code_1.jpeg)
+
 ### Reto 3: Encendiendo un LED con etiquetas
 
 ### Reto 4: Pulsador controlando un LED
