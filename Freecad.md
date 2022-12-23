@@ -132,6 +132,21 @@ Una vez tenemos el croquis como ya es costumbre cambiamos al banco de trabajo Pa
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/soporte_movil_extruido.png)
 
 ### Reto 5: Ficha
+
+Aquí se nos reta a diseñar una ficha de juego de mesa en 3D, diseñando un croquis de una parte de la ficha en el plano XZ y luego extruyendolo alrededor del eje Z para crear una figura simétrica.
+
+Este reto es un poco más dificil que los anteriores, pero sigue sin ser problema para nosotros que depues de tantos retos tenemos a Freecad como mejor amigo! Asi que vamos al banco de trabajo sketcher, miramos el croquis de referencia y fijandonos en sus retricciones y aplicandolas a nuestro diseño creamos una figura idéntica.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/ficha_restringida.png)
+
+Ahora para finalizar este reto nos dirigimos al banco de trabajo Part y con la herramienta llamada Girar que podemos ver en la siguiente imagen
+
+![image](https://user-images.githubusercontent.com/78978326/209347185-a34f0ec4-fe0b-4628-9e05-9cbc71d18d11.png)
+
+Podemos extruir nuestra ficha a lo largo de un eje de forma circular. Seleccionamos el eje z y así obtenemos un resultado como el siguiente
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_juego.png)
+
 ### Reto 6: Tope con tornillo y tuerca
 
 ## Proyecto Mectrónica
