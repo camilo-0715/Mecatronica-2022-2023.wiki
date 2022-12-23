@@ -20,6 +20,9 @@ Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicaci
 ## Trabajo individual
 
 ### Reto 1: Vistas
+Este reto es una tarea sencilla para comprobar si hemos entendido como funciona la personalización de vistas de Freecad. EN el se pedía abrir un modelo de un domo y representar tres vistas, seleccionando la opción mosaico de pestañas y buscando las vistas adecuadas, el reto fue pan comido !
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/74f501226209b9a9904c6301e58f86f3a0cec14c/FreeCad/freecad/Captura%20de%20pantalla%20de%202022-12-03%2019-31-59.png)
 
 ### Reto 2: Traslaciones y rotaciones
 
