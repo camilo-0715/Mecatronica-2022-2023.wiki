@@ -31,9 +31,15 @@ Para este reto simplemente teniamos que colocar unos objetos que se encontraban 
 
 ### Reto 3: Pieza de mecano
 
+Este reto consistia en diseñar una pieza de mecano con 5 taladros usando copy&paste. Lo primero fue crear la base usando el banco part modificando un cubo para que tuviera las medidas que nos indicaban en el ejemplo. Para los huecos de los taladros utilizando también el banco de trabajo Part creé 5 cilindros iguales del tamaño de los agujeros de la imagen de referencia, los coloque a las distancias correctas en la base y con la herramineta booleana de cortar creamos unos agujeros del tamaño de los cilindros en la base. Para finalizar utilizando la herramineta medir, añadí medidas a la figura para demostrar que todas las medidas tienen los valores correctos.
 
+Por otro lado y aunque no se pedía, pinte la figura de un color para que no quedara tan sosa.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/mecano.png)
 
 ### Reto 4: Portapendrives
+
+
 
 ### Reto 5: Castillo
 
