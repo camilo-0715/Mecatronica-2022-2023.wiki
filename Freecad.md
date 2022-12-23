@@ -164,7 +164,7 @@ Finalmente empezamos otro nuevo sketch en el plano ZX en este diseñamos la cavi
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/hueco_tuerca_tornillo.png)
 
-Después de todo esto, deberiamos tener la pieza ya terminada, asi que como hemos hecho en retos anteriores le cambiamos la apariencia habremos terminado.
+Después de todo esto, deberiamos tener la pieza ya terminada, asi que como hemos hecho en retos anteriores le cambiamos la apariencia a una más bonita y habremos terminado con este reto.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_tornillo.png)
 
