@@ -15,7 +15,7 @@ Y aquí un pequeño "juego" utilizando solo el hardware de la FPGA en el que enc
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/bd8bf82e56eca76791da5a9a207fbfdd0857a7cb/FPGAs/ejemplo_juego.png)
 
 
-Aquí vemos un contador básico contadores básicos
+Y aquí vemos un contador básico
 
 ![image](https://user-images.githubusercontent.com/78978326/201615666-65ab61c3-e59b-4dc7-8ed7-7af8da6a0941.png)
 
