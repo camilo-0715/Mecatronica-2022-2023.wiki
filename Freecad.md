@@ -107,6 +107,18 @@ Una vez terminado el sketch cambiamos a nuestro viejo amigo el banco de trabajo 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/robot.png)
 
 ### Reto 3: Pieza de mecano
+
+Este reto consistia en dibujar la pieza de mecano que ya vimos en retos anteriores, pero utilizando el banco uno de los bancos de trabajo de diseño de croquis y situando un agujero en el origen.
+
+En mi caso elegí usar el banco de trabajo sketcher y extruir la pieza como en el reto anterior. Así que otra vez empezamos creando un sketch en el plano XY y siguiendo las restricciones y dimiensiones indicadas en el croquis de referencia obtuve lo siguiente.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_mecano.png)
+
+Una vez finalizamos el plano, solo nos queda cambiar al banco de trabajo Part para extruir nuestra pieza y cambiarle la apariencia para darle algún color llamativo.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_mecano_normal.png)
+
+
 ### Reto 4: Soporte para móvil
 ### Reto 5: Ficha
 ### Reto 6: Tope con tornillo y tuerca
