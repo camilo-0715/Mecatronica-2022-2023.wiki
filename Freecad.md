@@ -183,7 +183,25 @@ Después de todo esto, deberiamos tener la pieza ya terminada, asi que como hemo
 
 ## Proyecto Mectrónica
 
-En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyect.
+Para mi proyecto de mecatrónica, los kombat-bots, que realizé con mi compañero Luis miguel aproveché la oportuninad para prácticar realizando el diseño de el zero-bot con freecad y asi tmabién añadirlo mi bitácora personal, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he realizado para el proyecto.
+
+Toda la carcasa del robot fue hecha con una mezcla de los bancos de trabajo sketch y Part.
+
+![image](https://user-images.githubusercontent.com/78978326/209359822-e0ed4e65-6aaa-4125-b4c1-f4c79c66f651.png)
+
+Las placas de refuerzo para el morro del robot fueron creadas con el banco de trabajo sketch, creando puntos y uniendolos entre si con rectas, extrapolando un poco las técnicas utilizadas en inkscape.
+
+![image](https://user-images.githubusercontent.com/78978326/209359857-c71d03f6-4a6b-41a8-b5c9-6c158b00c723.png)
+
+una vez extruido el sketch de las placas de refuerzo este fue el resultado.
+
+![image](https://user-images.githubusercontent.com/78978326/209359884-a1c15e44-ad53-4a68-ab9c-085b8c19386b.png)
+
+El hacha fue importado de un modelo de internet, modificando sus dimensiones conseguimos un tamaño correcto para que fuera el arma del robot
+
+![image](https://user-images.githubusercontent.com/78978326/209360000-1b05abbd-114c-4c0d-8f3e-ab4a5df1b938.png)
+
+Para finalizar dejo unas imagénes con el modelo del robot ya terminado y listo para imprimir
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/5dcc0ac5def2ace169eaa0cc77b82c346b27b859/AutoCad/foto_3.png)
 
