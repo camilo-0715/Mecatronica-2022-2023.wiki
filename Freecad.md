@@ -18,7 +18,7 @@ Con el banco de trabajo sketcher también realize algunos diseños en clase como
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/cuadrado_circulo_terminado.png)
 
-El cual realize con dos sketches que luego extruje, uno para el cuadrado.
+El cual realize con dos sketches que luego extruje con el banco de trabajo Part, uno para el cuadrado.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/cuadrado_circulo_sketch.png)
 
