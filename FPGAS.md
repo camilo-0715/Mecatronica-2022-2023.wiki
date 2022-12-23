@@ -76,7 +76,7 @@ En el punto número dos de este reto se nos pide encender 4 LEDs en vez de 2, Pa
 
 En la siguiente imagén podemos ver los cuatro LEDs encendidos con una ejecución de esto código
 
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_demo_1.jpeg)
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_demo_2.jpeg)
 
 Por último en la tercer parte de este se nos pide encender todos los 8 LEDs presentes en la FPGA, para esto simplemente duplicamos los dos circuitos que antes nos proporcionaban la activación de 4 LEDs, añadiendo a estos nuevos circuitos los LEDs restantes como salidas, como se ve en el código de a continuación.
 
@@ -88,8 +88,21 @@ Como vemos en la siguiente imagén al cargar este código en la FPGA se enciende
 
 ### Reto 3: Encendiendo un LED con etiquetas
 
+Este ejercicio es igual que el primer ejericio, con el cambio de que ahora incorporaremos las etiquetas. Para incorporar estas herramientas simplemente sustituimos las conexiones directas con conexiones mediante etiquetas obteniendo un resultado parecido al siguiente.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_3_code.jpeg)
+
+Y como vemos a continuación al cargar este código se enciende el LED número 7.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_3_demo.jpeg)
 
 ### Reto 4: Pulsador controlando un LED
+En este reto, crearemos un mecanismo muy simple, controlaremos un LED conun pulsador, en nuestro caso elegiremos controlar el LED 7 con el pulsador SW1
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_4_code.jpeg)
+
+En el siguiente video se puede comprobar como al cargar este código en la alahambra II tenemos el resultado pedido.
+
 
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
