@@ -45,6 +45,10 @@ PAra este reto se pedia crear Portapendrives cuya imagén nos proporcionaban com
 
 ### Reto 5: Castillo
 
+En este reto solo se adjunta una imagén referencia de un castillo la cual tenemos que tomar como referencia para diseñar nuestro propio castillo. Nuevamente utilizamos el banco de trabajo Part. Empezamos creando un torreon de los cuatro que hay en las esquinas del castillo, para ello creamos un rectangulo alargado y le colocamos cuatro cuadrados identicos en las esquinas de la cara superior, con la herramineta bolleana unión juntamos todos estos elementos en una misma figura. El siguiente paso generar tres copas identicas de esta figura y unirlas entre si con formas rectangulares con la mitad de altura y de grosor de manera que los cuatro torreones se situen en las cuatro esquinas, con esto ya deberiamos tener la forma de un castillo. Finalmente con la herramineta booleana cortar, restamos una figura en forma de rectángulo en una de las caras del castillo creando así una entrada.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/castillo.png)
+
 ### Reto 6: Anillo osito
 
 ### Reto 7: Anillo de diablillo
