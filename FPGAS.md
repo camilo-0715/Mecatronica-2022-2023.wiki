@@ -25,7 +25,7 @@ Estos solo son unos cuantos ejemplos a los que me acordé de sacarles una foto a
 # Trabajo individual
 ***
 
-## Retos: Diseño digital. FPGAs Libres. Icestudio
+## Diseño digital. FPGAs Libres. Icestudio
 
 Los retos de esta parte consistían basicamente en instalarse icestudio en tu ordenador personal, comprobar que todo funcionara e instalar algunas colecciones para la realización de las siguientes prácticas. A continuación dejo una foto de iceStudio instalado en mi ordenador y de las colleciones que he añadido
 
