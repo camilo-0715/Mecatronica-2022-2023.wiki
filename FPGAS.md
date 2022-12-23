@@ -74,7 +74,20 @@ En el punto número dos de este reto se nos pide encender 4 LEDs en vez de 2, Pa
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_code_2.jpeg)
 
+En la siguiente imagén podemos ver los cuatro LEDs encendidos con una ejecución de esto código
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_demo_1.jpeg)
+
+Por último en la tercer parte de este se nos pide encender todos los 8 LEDs presentes en la FPGA, para esto simplemente duplicamos los dos circuitos que antes nos proporcionaban la activación de 4 LEDs, añadiendo a estos nuevos circuitos los LEDs restantes como salidas, como se ve en el código de a continuación.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_code_3.jpeg)
+
+Como vemos en la siguiente imagén al cargar este código en la FPGA se encienden todos los LEDs
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/reto_2_demo_3.jpeg)
+
 ### Reto 3: Encendiendo un LED con etiquetas
+
 
 ### Reto 4: Pulsador controlando un LED
 
