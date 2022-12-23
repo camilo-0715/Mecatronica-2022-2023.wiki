@@ -31,6 +31,28 @@ Los retos de esta parte consistían basicamente en instalarse icestudio en tu or
 ![image](https://user-images.githubusercontent.com/78978326/209365550-f6f91e64-f33d-405f-b55d-44349799ca19.png)
 
 ## Domadores de bits
+
+### Reto 1: Encender un LED
+
+### Reto 2: Encender dos LEDs
+
+### Reto 3: Encendiendo un LED con etiquetas
+
+### Reto 4: Pulsador controlando un LED
+
+### Reto 5: Dos pulsadores controlando un LED cada uno
+
+### Reto 6: Pulsador invertido
+
+### Reto 7: Dos LEDs en oposición de fase
+
+### Reto 8: Dos leds y dos pulsadores en buses
+
+### Reto 9: Etiquetas y buses
+
+### Reto 10: Mostrando un número en los 8 LEDs
+
 ## Domadores de bits. Continuación
+
 ## Señales y tiempo
 ## Control digital de motores
