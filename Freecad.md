@@ -89,6 +89,15 @@ Para terminar el trabajo y que nuestro marcianito sea igual que el de la figura 
 
 ## croquis de Freecad
 
+### Reto 1: Moneda Corazón SVG
+### Reto 2: Cabeza de robot
+### Reto 3: Pieza de mecano
+### Reto 4: Soporte para móvil
+### Reto 5: Ficha
+### Reto 6: Tope con tornillo y tuerca
+
+## Proyecto Mectrónica
+
 En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyect.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/5dcc0ac5def2ace169eaa0cc77b82c346b27b859/AutoCad/foto_3.png)
