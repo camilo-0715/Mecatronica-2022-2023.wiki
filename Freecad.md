@@ -14,7 +14,7 @@ Una vez teníamos dominado lo básico, era hora de adentrarse en el diseño de v
 
 ![image](https://user-images.githubusercontent.com/78978326/209230936-04d74b5f-a6ca-4cdb-8929-35ebc5da471b.png)
 
-También realize algunos diseños con estos bancos de trabajo en clase como este.
+Con el banco de trabajo sketcher también realize algunos diseños con estos bancos de trabajo en clase como este.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/cuadrado_circulo_terminado.png)
 
