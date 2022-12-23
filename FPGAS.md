@@ -19,7 +19,7 @@ Y aquí vemos un contador básico
 
 ![image](https://user-images.githubusercontent.com/78978326/201615666-65ab61c3-e59b-4dc7-8ed7-7af8da6a0941.png)
 
-Estos solo son unos cuantos ejemplos a los que le saque foto a medida que los iba realizando pero la realidad es que hicimos muchas otras cosas con conceptos diferentes, esto se verá mas a fondo en la parte de los retos realizados en casa como trabajo individual
+Estos solo son unos cuantos ejemplos a los que me acordé de sacarles una foto a medida que los iba realizando en clase pero la realidad es que hicimos muchas otras cosas con conceptos diferentes e incluso sensores y actuadores externos, esto se verá mas a fondo en la parte de los retos realizados en casa como trabajo individual
 
 ***
 # Trabajo individual
