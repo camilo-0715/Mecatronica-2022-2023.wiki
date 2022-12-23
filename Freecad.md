@@ -108,9 +108,9 @@ Una vez terminado el sketch cambiamos a nuestro viejo amigo el banco de trabajo 
 
 ### Reto 3: Pieza de mecano
 
-Este reto consistia en dibujar la pieza de mecano que ya vimos en retos anteriores, pero utilizando el banco uno de los bancos de trabajo de diseño de croquis y situando un agujero en el origen.
+Este reto consistia en dibujar la pieza de mecano que ya vimos en retos anteriores, pero utilizando el banco uno de los bancos de trabajo de diseño de croquis y situando un agujero en el origen y luego extruyendo el croquis con el banco de trabajo Part.
 
-En mi caso elegí usar el banco de trabajo sketcher y extruir la pieza como en el reto anterior. Así que otra vez empezamos creando un sketch en el plano XY y siguiendo las restricciones y dimiensiones indicadas en el croquis de referencia obtuve lo siguiente.
+Así que otra vez empezamos creando un sketch en el plano XY y siguiendo las restricciones y dimiensiones indicadas en el croquis de referencia obtuve lo siguiente y en el enunciado.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_mecano.png)
 
@@ -120,6 +120,17 @@ Una vez finalizamos el plano, solo nos queda cambiar al banco de trabajo Part pa
 
 
 ### Reto 4: Soporte para móvil
+
+En esta ocasión volvemos a tener un reto de crear un croquis y extruirlo con el banco Parts, Pero esta vez el croquis a diseñar se debe hacer en el plano ZY y luego ser extruido 28 mm.
+
+Como en retos anteriores empezamos creando un sketch, pero esta vez en el pano ZY y siguiendo las restricciones y dimiensiones indicadas en el croquis de referencia obtenemos un diseño idéntico.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/soporte_movil.png)
+
+Una vez tenemos el croquis como ya es costumbre cambiamos al banco de trabajo Part y extruimos los 28mm indicados en el enunciado luego le damos click derecho a la pieza, seleccionamos apariencia y cambiamos el material a alguno que nos guste.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/soporte_movil_extruido.png)
+
 ### Reto 5: Ficha
 ### Reto 6: Tope con tornillo y tuerca
 
