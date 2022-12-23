@@ -39,7 +39,9 @@ Por otro lado y aunque no se pedía, pinte la figura de un color para que no que
 
 ### Reto 4: Portapendrives
 
+PAra este reto se pedia crear Portapendrives cuya imagén nos proporcionaban como ejemplo, usando geometría constructiva. La metodología para la creación de esta figura fue muy similar a la de la figura anterior,utilizando el banco de trabajo Part, primero transformando un cubo creamos un rectáncgulo base de las mismas medidas que el ejemplo que veiamos, luego utilizando el mismo método creamos tres rectángulos de 4,9mm x 12,4 las cuales son las medidas que nos indica la imagen de referencia y por último con la herramienta booleana cortar creamos unos agujeros en la base utilizando estos pequeños rectángulos en las mismas localizaciones que los tiene la imagén de referencia. Para finalizar añadimos un poco de color a la figura y con la herramienta medir comprobamos que todas las la dimensiones y distancias sean iguales a la de la imgagén de referencia y woallah tenemos porta pendrive.
 
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/porta_pendrives.png)
 
 ### Reto 5: Castillo
 
