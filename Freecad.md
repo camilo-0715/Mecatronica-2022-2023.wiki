@@ -89,6 +89,8 @@ Para terminar el trabajo y que nuestro marcianito sea igual que el de la figura 
 
 ## croquis de Freecad
 
+En esta parte indagaremos un poco más en los bancos de trabajo específicos para el diseño de croquis en Freecad como el banco de trabajo sketcher o el banco de trabajo Part Desing
+
 ### Reto 1: Moneda Corazón SVG
 ### Reto 2: Cabeza de robot
 ### Reto 3: Pieza de mecano
