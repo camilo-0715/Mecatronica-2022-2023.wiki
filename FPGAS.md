@@ -151,10 +151,24 @@ y Nuevamente podemos comprobar que el código funciona con una ejecución que ad
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/66e8a2e7a344ed37ce5ce356d54b94dacf2ad196/FPGAs/domador_de_bits/Reto_7_demo_2_AdobeExpress.gif)
 
-
 ### Reto 8: Dos leds y dos pulsadores en buses
+En este reto experimentaremos un poco más con los buses, para ello se nos piden conectar 2 LEDs a los dos pulsadores, mediante buses. esto lo conseguí con el siguiente código.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/66e8a2e7a344ed37ce5ce356d54b94dacf2ad196/FPGAs/domador_de_bits/Reto_8_code.jpeg)
+
+y como llevamos haciendo varios retos veremos el funcionamiento del código en el gif de a continuación
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_8_demo_AdobeExpress.gif)
 
 ### Reto 9: Etiquetas y buses
+
+Este reto consistía en crear exactamente el mismo circuito del reto anterior pero realizando las conexiones en vez de con cables, con eqtiquetas.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/66e8a2e7a344ed37ce5ce356d54b94dacf2ad196/FPGAs/domador_de_bits/Reto_9_code.jpeg)
+
+Como vemos en el gif de a continuación el código funciona igual al anterior
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_9_demo_AdobeExpress.gif)
 
 ### Reto 10: Mostrando un número en los 8 LEDs
 
