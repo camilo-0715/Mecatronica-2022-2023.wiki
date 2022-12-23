@@ -25,8 +25,13 @@ Este reto es una tarea sencilla para comprobar si hemos entendido como funciona 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/74f501226209b9a9904c6301e58f86f3a0cec14c/FreeCad/freecad/Captura%20de%20pantalla%20de%202022-12-03%2019-31-59.png)
 
 ### Reto 2: Traslaciones y rotaciones
+Para este reto simplemente teniamos que colocar unos objetos que se encontraban en un archivo proporcionado, en una manera concreta. Para realizar esto, simplemente le daba click derecho a los objetos que queria trasladar o rotas seleccionaba la opción de transformación y utilizando las flechas que te aparecen al seleccionar esta acción los coloque en el lugar indicado 
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/botella_euro_lata.png)
 
 ### Reto 3: Pieza de mecano
+
+
 
 ### Reto 4: Portapendrives
 
