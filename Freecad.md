@@ -1,9 +1,8 @@
 
-***
-# Sesiones de FreeCad
-***
 
-## Trabajo De Clase
+***
+# Trabajo De Clase
+***
 
 En estas sesiones nos hemos aventurado al mundo del diseño 3d de la mano de la herramienta FreeCad.
 Primero hemos visto como configurar Freecad, una herramineta muy personalizable y con un montón de opciones para adecuarse a cada usuario sin duda un software muy potente y encima de código libre!. Una vez teníamos nuestro espacio de trabajo configurado lo siguiente fue una primera toma de contacto con el banco de trabajo part, probablemente uno de los más intuitivos de todoseste nos permite crear, transformar, trasladar,rotar etc. figuras geométricas de todo tipo, además también nos ofrece herramientas bolleanas de extruccción etc.
@@ -17,7 +16,11 @@ Una vez teníamos dominado lo básico, era hora de adentrarse en el diseño de v
 
 Ya a partir de aqui fuimos libres para investigar y experimentar con la aplicación a nuestro gusto y empezar a crear nuestros propios diseños con todo lo aprendido.
 
-## Trabajo individual
+***
+# Trabajo individual
+***
+
+## Freecad básico
 
 ### Reto 1: Vistas
 Este reto es una tarea sencilla para comprobar si hemos entendido como funciona la personalización de vistas de Freecad. EN el se pedía abrir un modelo de un domo y representar tres vistas, seleccionando la opción mosaico de pestañas y buscando las vistas adecuadas, el reto fue pan comido !
@@ -83,6 +86,8 @@ Y listo! ya tenemos las dos mitades, solo nos queda juntarlas y unirlas con una 
 Para terminar el trabajo y que nuestro marcianito sea igual que el de la figura de referencia, ponemos el marciano encima de un circulo, que creamos con un cilindro, unimos los dos objetos y le cambiamos la apriencia para que tenga un material de nuestra elección.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/marcianito.png)
+
+## croquis de Freecad
 
 En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyect.
 
