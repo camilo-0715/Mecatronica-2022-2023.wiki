@@ -33,6 +33,13 @@ Los retos de esta parte consistían basicamente en instalarse icestudio en tu or
 ## Domadores de bits
 
 ### Reto 1: Encender un LED
+Este reto fue muy sencillo de realizar, simplemente tuve que poner un bit a 1 en uno de los leds de la Fpga, el cósdigo seria el siguiente.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_1_code.jpeg)
+
+A continuación se muestra como el LED de la fpga se enciende
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_1_demo.jpeg)
 
 ### Reto 2: Encender dos LEDs
 
