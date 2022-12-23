@@ -148,6 +148,26 @@ Podemos extruir nuestra ficha a lo largo de un eje de forma circular. Selecciona
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_juego.png)
 
 ### Reto 6: Tope con tornillo y tuerca
+Ha sido un largo camino pero hemos llegado al último reto de Freecad! Aqui tendremos que hacer un tope de eje con tornillo y alojamiento para tuerca utilizando esta vez el banco Part Desing.
+
+Primero que nada nos dirigimos al banco de trabajo part desig y empezamos un nuevo sketch en el plano XY aquí realizamos el siguiente diseño
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/cuadrado_tornillo.png)
+
+terminamos nuestro sketch y extruimos el cuerpo. Luego iniciamos un nuevo sketch en el plano ZY, aqui siguiendo las medidas de la imagén de referencia y sus restricciones diseñamos el circulo en el que va a ir el tornillo en nuestra pieza.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/circulo_tornillo.png)
+
+Terminamos el sketch y ahora con la herramienta de vaciado de Part Desing, le restamos el sketch del circulo a nuestra pieza anterior de manera que la nueva cavidad llegue solo hasta el agujero del centro.
+
+Finalmente empezamos otro nuevo sketch en el plano ZX en este diseñamos la cavidad de la tuerca siguiendo nuevamente las restricciones de la referencia que se nos adjunta en el enunciado del ejercicio. Terminamos el sketch y como antes con la herramineta vaciado creamos una cavidad para la tuerca.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/hueco_tuerca_tornillo.png)
+
+Después de todo esto, deberiamos tener la pieza ya terminada, asi que como hemos hecho en retos anteriores le cambiamos la apariencia habremos terminado.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/pieza_tornillo.png)
+
 
 ## Proyecto Mectrónica
 
