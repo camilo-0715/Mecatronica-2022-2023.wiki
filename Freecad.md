@@ -92,7 +92,20 @@ Para terminar el trabajo y que nuestro marcianito sea igual que el de la figura 
 En esta parte indagaremos un poco más en los bancos de trabajo específicos para el diseño de croquis en Freecad como el banco de trabajo sketcher o el banco de trabajo Part Desing
 
 ### Reto 1: Moneda Corazón SVG
+En este reto nos proponen crear una moneda con un vaciado en forma de corazon. Este reto es muy sencillo, simplemente creamos un nuevo croquis en el eje XY con el banco de trabajo Part desing, creamos un circulo, lo extruimos, y con la técnica de vaciado creamos un agujero en medio con forma de corazón.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/corazon.png)
+
 ### Reto 2: Cabeza de robot
+
+Crear una figura como parecida a la imagén de referncia utilizando el banco de trabajo sketcher era el reto que se proponía en este apartado. Así que para solucionarlo me dirigí al banco de trabajo que ya comentamos, cree un sketch en el plano XY y me puse manos a la obra, intente hacer un diseño parecido al de la imagén referencia aunque ajustando las dimensiones a mi gusto, obteniendo el siguiente sketch
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/robot_con_restricciones.png)
+
+Una vez terminado el sketch cambiamos a nuestro viejo amigo el banco de trabajo Part y con la herramineta extruir convertimos nuestro croquis en un diseño 3d.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/croquis/robot.png)
+
 ### Reto 3: Pieza de mecano
 ### Reto 4: Soporte para móvil
 ### Reto 5: Ficha
