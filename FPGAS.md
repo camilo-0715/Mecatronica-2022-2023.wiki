@@ -44,15 +44,24 @@ A continuación se muestra como el LED de la fpga se enciende
 ### Reto 2: Encender dos LEDs
 
 Este reto consta de tres partes, en la primera tenemos que seguir los siguientes puntos: 
-    * Copy & paste del reto 1
-    * NO PUEDE HABER DOS SALIDAS IGUALES!!
-    * Tampoco puede tirar dos cables a la misma salida
-    * IDEA: Dos circuitos en paralelo
-    * Colocar un bit 0 sobre un bit a 1
-    * Mostrar que se colocan unos bloques sobre otros para sustituir
-    * Borrar bloque 0
-    * Tirar un segundo cable
-    * Mover el cable
+
+    1.  Copy & paste del reto 1
+
+    2.  NO PUEDE HABER DOS SALIDAS IGUALES!!
+
+    3.  Tampoco puede tirar dos cables a la misma salida
+
+    4.  IDEA: Dos circuitos en paralelo
+
+    5.  Colocar un bit 0 sobre un bit a 1
+
+    6.  Mostrar que se colocan unos bloques sobre otros para sustituir
+
+    7.  Borrar bloque 0
+
+    8.  Tirar un segundo cable
+
+    9.  Mover el cable
 Estas especificaciones las cumplimos con las siguiente secuencia de bloques de icestudio
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_code_1.jpeg)
@@ -61,6 +70,9 @@ En la siguiente imagén vemos como los dos led se encienden.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_demo_1.jpeg)
 
+En el punto número dos de este reto se nos pide encender 4 LEDs en vez de 2, Para esto simplemente añadimos otros led más como salida y los conectamos al circuito que teniamos antes de esta manera.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/3793f88fa669a2d5c0999dc97ef5953058f7b7d3/FPGAs/domador_de_bits/Reto_2_code_2.jpeg)
 
 ### Reto 3: Encendiendo un LED con etiquetas
 
