@@ -64,8 +64,27 @@ Entonces para realizar mi anillo de diablo, primero con el banco de trabajo Part
 
 ### Reto 8: Pieza retro: marcianito del space invaders
 
+Para el último reto de esta parte nos daban como imagén referencia un marcianito del juego space invaders, como la mayoría de personajes de juegos de esta época vemos que el marcianito es simétrico con respecto al plano X así que pense para ahorar tiempo en vez de diseñar todo el marcianito, podría simpplemente diseñar un mitad del marcianito, duplicar esa mitad, girarla 180 grados con respecto al eje X y juntarla con la otra mitad obteniendo así el marcianito entero.
 
-En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyecto.
+**¡Work smarter, not harder!**
+
+Así que me puse manos a la obra y diseñé una mitad del marcianito con el banco de trabajo Part ya que toda la figura se podía realizar jutando figuras geométricas sencillas.
+
+![image](https://user-images.githubusercontent.com/78978326/209335038-98e9e8e6-0348-4c07-aa0d-8e2f9609abbb.png)
+
+Una vez teníamos esta mitad como dije antes la duplicamos y giramos esta nueva figura giramos 180 grados con respecto al eje X obteniendo el siguiente resultado
+
+![image](https://user-images.githubusercontent.com/78978326/209335403-a4f67efa-16b2-470e-865c-889fddd8948c.png)
+
+Y listo! ya tenemos las dos mitades, solo nos queda juntarlas y unirlas con una herramineta booleana para crear nuestro marcianito
+
+![image](https://user-images.githubusercontent.com/78978326/209335559-faac7cce-ccfe-435b-bb37-75b3ad621668.png)
+
+Para terminar el trabajo y que nuestro marcianito sea igual que el de la figura de referencia, ponemos el marciano encima de un circulo, que creamos con un cilindro, unimos los dos objetos y le cambiamos la apriencia para que tenga un material de nuestra elección.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/314a4b71e8755d06749a4a61348d559da965aade/FreeCad/freecad/marcianito.png)
+
+En mi trabajo individual decidí aprender a utilizar el banco de trabajo sketch y aproveché la oportuninad para prácticar realizando el diseño de el proyecto de esta asignatura así además de prácticar con freecad y en mi trabajo de mi bitácora personal, avanzaba en el desarrollo del proyecto,, me pareció una gran manera de aprovechar el trabajo. A continuacón adjunto unas fotos de los diseños de freecad que he hecho para el proyect.
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/5dcc0ac5def2ace169eaa0cc77b82c346b27b859/AutoCad/foto_3.png)
 
