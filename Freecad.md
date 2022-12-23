@@ -201,8 +201,17 @@ El hacha fue importado de un modelo de internet, modificando sus dimensiones con
 
 ![image](https://user-images.githubusercontent.com/78978326/209360000-1b05abbd-114c-4c0d-8f3e-ab4a5df1b938.png)
 
-Para finalizar dejo unas imagénes con el modelo del robot ya terminado y listo para imprimir
+Ahora dejo unas imagénes con el modelo del robot ya terminado y listo para imprimir
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/5dcc0ac5def2ace169eaa0cc77b82c346b27b859/AutoCad/foto_3.png)
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/5dcc0ac5def2ace169eaa0cc77b82c346b27b859/AutoCad/foto_4.png)
+
+Para finalizar y despues de muchas horas de impresión 3D voy a dejar unas imagenes del robot fisico real, el resultado obtenido nos dejó a los dos integrantes del grupo bastante contento.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/eb74f35c9a2fa74898b0a46221678b00e65927cc/FreeCad/modelo_zero_bot/multimedia_zero_bot/WhatsApp%20Image%202022-12-23%20at%2016.34.48.jpeg)
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/eb74f35c9a2fa74898b0a46221678b00e65927cc/FreeCad/modelo_zero_bot/multimedia_zero_bot/WhatsApp%20Image%202022-12-23%20at%2016.35.37.jpeg)
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/eb74f35c9a2fa74898b0a46221678b00e65927cc/FreeCad/modelo_zero_bot/multimedia_zero_bot/WhatsApp%20Video%202022-12-23%20at%2016.34.54.mp4)
+Y a continuación podemos
