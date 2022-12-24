@@ -256,5 +256,15 @@ En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la 
 
 # Reto 2: Tocar la escala musical
 
+En este reto nos proponen crear un circuito que toque las 4 notas musicales propuestas en el reto anterior una a continuación de la otra con una separación de 1 segundo entre si, sin embargo como yo en vez de 4 notas hice 7 (do, re, mi, fa, sol, la , si) en vez de 4 notas tocaré 5 seguidas.
+
+El código que programé para conseguir esto consiste en los 7 generadores de cada nota, conectados todos a un multiplexor de 8 a 1 el cuál tiene conctada la salida a un pin en el cuál pondremos un zumbador. Además en el último hueco sobrante del multiplexor conectamos un bit a 0. Luego conectamos una constante con valor 1 a un corazón de bombeo de tics (así obtenemos tics cada segundo ) y esto lo conectamos a un contador de 2 bits el cual irá a la entrada set del multiplexor. Así el corazón bombeara tics cada segundo que harán incrementar el contador y este hará que vaya cambiando que entrada deja pasar el multiplexor de 0 a 7. Como tenemos conectada una señal a cada entrada del multiplexor esté irá dejando pasar hacía el zumbador una señal distinta cada segundo menos al llegar a la entrada 7 dondo como hay un bit a 0 no se emitira ningún ruido (habrá un parón al final de cada escala). A continuación podemos ver este código en icestudio
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/a8b746bae5fb5c6bdddd654bf5e80573b2cc76bd/FPGAs/escala_notas_musicales/multimedia/escala_musical_code.jpeg)
+
+finalmente en el enlace siguiente podremos ver un video en mi canal de youtube ejecutando este último y viendo como se reproduce la escala musical con intervalos de 1 segundo.
+
+[ENLACE AL VIDEO DE LA ESCALA MUSICAL](https://youtube.com/shorts/VHhDlRYOpRg?feature=share)
+
 
 ## Control digital de motores
