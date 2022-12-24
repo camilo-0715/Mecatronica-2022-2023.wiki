@@ -14,3 +14,10 @@ Una vez llegó mi pedido con el implante, estuve informandome a fondo sobre su i
 Hay distintas formas de instalación dependiendo del implante y su tamaño, el mío en concreto es un pequeño implante en forma de capsula, este vino dentro de una jeringa previamente esterilizada, por lo que su instalación consistía simplemente en  clavar la aguja debajo de la piel y apretar la jeringa para depositar el implante en el interior del cuerpo, luego retirar la aguja y dejar curar la herida para que el implante se quedará atrapado dentro de la piel. Además de la jeringa en el paquete del implante se adjunta, guantes, vendajes y todo tipo de instrumentos útiles para instlar el implante, todos previamente esterilizados. A continuación adjunto un video de youtube en el que se realiza una instalación con una explicación más detallada.
 
 [INSTALACIÓN DE UN IMPLANTE NFC](https://www.youtube.com/watch?v=Gj5g454AD4E&t=223s)
+
+# Periodo de recuperación
+
+A pesar de que el procedimiento de instalación es muy poco invasivo, y la herida que genera la aguja es pequeña, no dejamos de estar generandole un daño al cuerpo, el cuál necesitará un periodo de recuperación.
+En mi caso justo después de la instalación la zona en la que se encontraba el implante se inchó un poco, esto vino acompañado con un leve dolor sobretodo al realizar movimientos bruscos con la mano. Tanto el dolor como la inchazon fueron desapareciendo a medida que pasaban los días y aproximadamente una semana después de la instalación la zona estaba completamente recuperada. En cuanto a la abertura que deja la aguja en la mano esta tardo un día en cerrarse, no obstante, a día de hoy, aproximadamente un mes después de la instalación todavía conservo una marca en la manos derivada de la herida de la aguja, la cual eventualmente se convertirá en una pequeña cicatriz.
+
+# Riesgos y consecuencias
