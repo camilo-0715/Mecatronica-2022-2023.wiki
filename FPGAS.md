@@ -186,6 +186,7 @@ En este reto nos pedían tres requisitos con respecto al circuito anterior, Sepa
 
 En la siguiente imagén podemos ver una representación del número 100 en la placa
 
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/domador_de_bits/Reto_11_demo.jpeg)
 
 
 ## Domadores de bits. Continuación
