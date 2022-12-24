@@ -208,11 +208,10 @@ En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la 
 
 Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
-[ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA RE](https://youtube.com/shorts/wJrXMXKODe8?feature=share)
 
 En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
 
-![ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA RE](https://youtube.com/shorts/wJrXMXKODe8?feature=share)
+[ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA RE](https://youtube.com/shorts/wJrXMXKODe8?feature=share)
 
 Nota Mi: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
