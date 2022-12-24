@@ -192,4 +192,46 @@ En la siguiente imagén podemos ver una representación del número 100 en la pl
 ## Domadores de bits. Continuación
 
 ## Señales y tiempo
+
+# Reto 1: Generar notas musicales
+En esto reto se nos propone hacer los calculos pertinentes y el código necesario para generar una señal que en un zumbador nos genere las notas do, re, mi y fa ,sin embargo, de forma personal y con el fin de enontrar terminar la escala musical, también añadí a mi solución las notas sol, la y si.
+
+Lo primero de todo era realizar los calculos para hallar la manera de emitir cada nota, para ello primero necesitaba la frecuencia de cada nota. En una breve búsqueda de internet encontre que las notas do, re, mi, fa, sol, la y si se correpsondían a las frecuencias 261.6 hz, 294 hz, 330 hz, 349 hz, 392 hz, 440 hz y 494 hz respectivamente con esto en mente calculamos cada nota y los bits necesarios para tocarla:
+
+Nota do: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/do_code.jpeg)
+
+Nota do: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/do_code.jpeg)
+
+Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/re_code.jpeg)
+
+Nota Mi: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/mi_code.jpeg)
+
+Nota Fa: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/fa_code.jpeg)
+
+Nota sol: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/sol_code.jpeg)
+
+Nota la: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/la_code.jpeg)
+
+Nota si: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/si_code.jpeg)
+
+
+# Reto 2: Tocar la escala musical
+
+
 ## Control digital de motores
