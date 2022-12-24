@@ -23,7 +23,7 @@ En mi caso justo después de la instalación la zona en la que se encontraba el 
 
 # Riesgos y consecuencias
 
-##Riesgos
+## Riesgos
 
 Como ya dije antes, aunque muy pequeño le estamos generando un daño al cuerpo y además estamos introduciendole un cuerpo extraño y esto siempre conlleva distintos tipos de riegos.
 
