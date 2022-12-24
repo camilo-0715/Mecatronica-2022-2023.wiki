@@ -23,10 +23,18 @@ En mi caso justo después de la instalación la zona en la que se encontraba el 
 
 # Riesgos y consecuencias
 
+##Riesgos
+
 Como ya dije antes, aunque muy pequeño le estamos generando un daño al cuerpo y además estamos introduciendole un cuerpo extraño y esto siempre conlleva distintos tipos de riegos.
 
 El primer riesgo es que se genere una infección a partir de la herida de la instalación, no obstante si utilizamos los materiales que se nos ofrecen para la instalación al comprar el implante los cuales vienen previamente esterilizados y si realizamos la instalación en un lugar limpio y de manera correcta, el riesgo de infección o de producir una herida grave es mínimo. Además el implante esta hecho de un vidrio especial antialérgico por lo que es muy difícil que el cuerpo lo rechaze
 
-EL segundo riesgo en el que alguien podria pensar sería el riesgo de que el implante se rompiera al darse un golpe, pero debido al tamaño del implante y a la dureza del material del que esta hecho, que esto ocurra es practicamente imposible sin aplicar una cantidad de fuerza mecánica que destroze por completo la mano.
+El segundo riesgo en el que alguien podria pensar sería el riesgo de que el implante se rompiera al darse un golpe, pero debido al tamaño del implante y a la dureza del material del que esta hecho, que esto ocurra es practicamente imposible sin aplicar una cantidad de fuerza mecánica que destroze por completo la mano.
 
 Por último el implante es completamente compatible con escanéres de aeropuertos, yo mismamente he hecho varios viajes con el implate y no he tenido ningún tipo de problema y además también es compatible con esceneres de resonancia magnética, esto no lo he comprobado personalmente ya que no me he realizado ninguna resonancia magnetica recientemente, pero en la página de compra se especifica que no debería haber ningún problema
+
+En cuanto a las molestias que pueda generar un implante de este tipo como ya comenté en el apartado de recuperación al principio sentía un leve dolor sobretodo cuando se apretaba la zona del implante, sin embargo hoy en día el implante no me genera ningún tipo de molestia, soy capaz de tocarlo y apretarlo sin molestia alguna e incluso muchas veces se me olvida que lo llevo dentro.
+
+## Extracción
+
+En caso de que después de su instalación quisieras retirar un implante de este tipo, el procedimiento no sería tan fácil como el de instlación. Primero que nada su extracción debería realizarla alguien cualificado (médico, efermero etc.) y el procedimiento constaria en realizar un pequeño corte con bisturí en la zona en la que se localiza el implante y este debería salir facilmente. Posteriormente habría que sellar la herida de la manera que el médico o enfermera que realizé la intervención crea conveniente
