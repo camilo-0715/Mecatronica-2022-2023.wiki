@@ -236,7 +236,7 @@ Nota sol: en la imagén de a continuación vemos el cálculo que se realizó par
 
 En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota sol
 
-[ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA SOL](https://youtube.com/shorts/PwOZRVvzU3o?feature=share)
+[ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA SOL](https://youtube.com/shorts/oS6IJvhA524?feature=share)
 
 Nota la: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
