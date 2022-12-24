@@ -202,14 +202,15 @@ Nota do: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/do_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota do
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA DO](https://youtube.com/shorts/ntEl6mznHgU?feature=share)
 
 Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/re_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota re
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA RE](https://youtube.com/shorts/wJrXMXKODe8?feature=share)
 
@@ -217,7 +218,7 @@ Nota Mi: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/a8b746bae5fb5c6bdddd654bf5e80573b2cc76bd/FPGAs/notas_musicales/multimedia/nota_mi_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota mi
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA MI](https://youtube.com/shorts/ly866blFucY?feature=share)
 
@@ -225,7 +226,7 @@ Nota Fa: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/a8b746bae5fb5c6bdddd654bf5e80573b2cc76bd/FPGAs/notas_musicales/multimedia/nota_fa_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota fa
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA FA](https://youtube.com/shorts/PwOZRVvzU3o?feature=share)
 
@@ -233,7 +234,7 @@ Nota sol: en la imagén de a continuación vemos el cálculo que se realizó par
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/a8b746bae5fb5c6bdddd654bf5e80573b2cc76bd/FPGAs/notas_musicales/multimedia/nota_sol_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota sol
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA SOL](https://youtube.com/shorts/PwOZRVvzU3o?feature=share)
 
@@ -241,7 +242,7 @@ Nota la: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/la_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota la
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA LA](https://youtube.com/shorts/TS9Rydk9lBs?feature=share)
 
@@ -249,7 +250,7 @@ Nota si: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/si_code.jpeg)
 
-En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
+En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota si
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA SI](https://youtube.com/shorts/4RbSqQ1w-5g?feature=share)
 
