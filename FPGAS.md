@@ -208,15 +208,15 @@ Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para
 
 Nota Mi: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/mi_code.jpeg)
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/nota_mi_code.jpeg)
 
 Nota Fa: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/fa_code.jpeg)
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/nota_fa_code.jpeg)
 
 Nota sol: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/sol_code.jpeg)
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/nota_sol_code.jpeg)
 
 Nota la: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
