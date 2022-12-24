@@ -202,10 +202,6 @@ Nota do: en la imagén de a continuación vemos el cálculo que se realizó para
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/do_code.jpeg)
 
-Nota do: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
-
-![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/do_code.jpeg)
-
 Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/965662d29442eee6df1a246a049534b02b3c7786/FPGAs/notas_musicales/multimedia/re_code.jpeg)
