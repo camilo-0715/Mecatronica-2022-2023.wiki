@@ -204,7 +204,7 @@ Nota do: en la imagén de a continuación vemos el cálculo que se realizó para
 
 En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la señal generada a traves de un zumbador tocando así la nota
 
-[ENLACE AL VIDEO](https://youtube.com/shorts/ntEl6mznHgU?feature=share)
+[ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA DO](https://youtube.com/shorts/ntEl6mznHgU?feature=share)
 
 Nota Re: en la imagén de a continuación vemos el cálculo que se realizó para encontrar el módulo necesario para emitir una señal capaz de reproducir esta nota y el número de bits necesarios para crear esta señal, ademas del código para generar la nota
 
