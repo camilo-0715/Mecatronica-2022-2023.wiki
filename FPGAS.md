@@ -193,7 +193,7 @@ En la siguiente imagén podemos ver una representación del número 100 en la pl
 
 ## Señales y tiempo
 
-# Reto 1: Generar notas musicales
+### Reto 1: Generar notas musicales
 En esto reto se nos propone hacer los calculos pertinentes y el código necesario para generar una señal que en un zumbador nos genere las notas do, re, mi y fa ,sin embargo, de forma personal y con el fin de enontrar terminar la escala musical, también añadí a mi solución las notas sol, la y si.
 
 Lo primero de todo era realizar los calculos para hallar la manera de emitir cada nota, para ello primero necesitaba la frecuencia de cada nota. En una breve búsqueda de internet encontre que las notas do, re, mi, fa, sol, la y si se correpsondían a las frecuencias 261.6 hz, 294 hz, 330 hz, 349 hz, 392 hz, 440 hz y 494 hz respectivamente con esto en mente calculamos cada nota y los bits necesarios para tocarla:
@@ -254,7 +254,7 @@ En este enlace podremos encontrar un video en mi canal de youtube, emitiendo la 
 
 [ENLACE AL VIDEO EN EL QUE SE TOCA LA NOTA SI](https://youtube.com/shorts/4RbSqQ1w-5g?feature=share)
 
-# Reto 2: Tocar la escala musical
+### Reto 2: Tocar la escala musical
 
 En este reto nos proponen crear un circuito que toque las 4 notas musicales propuestas en el reto anterior una a continuación de la otra con una separación de 1 segundo entre si, sin embargo como yo en vez de 4 notas hice 7 (do, re, mi, fa, sol, la , si) en vez de 4 notas tocaré 5 seguidas.
 
