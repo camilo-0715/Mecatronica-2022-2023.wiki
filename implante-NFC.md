@@ -37,4 +37,10 @@ En cuanto a las molestias que pueda generar un implante de este tipo como ya com
 
 ## Extracción
 
-En caso de que después de su instalación quisieras retirar un implante de este tipo, el procedimiento no sería tan fácil como el de instlación. Primero que nada su extracción debería realizarla alguien cualificado (médico, efermero etc.) y el procedimiento constaria en realizar un pequeño corte con bisturí en la zona en la que se localiza el implante y este debería salir facilmente. Posteriormente habría que sellar la herida de la manera que el médico o enfermera que realizé la intervención crea conveniente
+En caso de que después de su instalación se quisiera retirar un implante de este tipo, el procedimiento no sería tan fácil como el de instlación. Primero que nada su extracción debería realizarla alguien cualificado (médico, efermero etc.) y el procedimiento constaria en realizar un pequeño corte con bisturí en la zona en la que se localiza el implante y este debería salir facilmente. Posteriormente habría que sellar la herida de la manera que el médico o enfermera que realizé la intervención crea conveniente
+
+# El xSIID
+
+como ya mencioné anteriormente el modelo de implante que tengo actualmente es el xSIID. Este implante en su interior tiene un chip ISO14443A  NFC type 2 que actua en un rango de frecuencia de 13.56MHz y contiene una memoria de aproximadamente 1 KB de memoria habilitada para escritura del usuario. Además incluye un indicador LED el cual se enciende cuando escaneamos el chip.
+
+
