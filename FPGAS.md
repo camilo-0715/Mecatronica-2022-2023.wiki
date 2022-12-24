@@ -171,6 +171,24 @@ Como vemos en el gif de a continuación el código funciona igual al anterior
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_9_demo_AdobeExpress.gif)
 
 ### Reto 10: Mostrando un número en los 8 LEDs
+Este ejericicio consistia en representar un número en binario mediante los LEDs de la FPGA representando un LED ecendedido un bit a 1 y un LED apagado un LED a 0. El número que elegí representar fue el 100
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_10_code.jpeg)
+
+Ahora vemos una foto del número representado
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_10_demo.jpeg)
+
+### Reto 11: Separando y juntando buses
+En este reto nos pedían tres requisitos con respecto al circuito anterior, Separar la constante de 8 bits en 2 de 4, Volver a juntarla con Join, Mostrar resultado en 8 leds.
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_11_code.jpeg)
+
+En la siguiente imagén podemos ver una representación del número 100 en la placa
+
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/e70f4bee5dd25b665d69b1c033f06b681a7d3cfa/FPGAs/domador_de_bits/Reto_11_demo.jpeg)
+
+
 
 ## Domadores de bits. Continuación
 
