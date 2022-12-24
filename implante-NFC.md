@@ -46,3 +46,5 @@ como ya mencioné anteriormente el modelo de implante que tengo actualmente es e
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/7e142a07319a9c97577ae520f98ea12fad5a009c/implante_NFC/video_led_implante.gif)
 
 # Aplicaciones
+
+Claramente estamos frente a una tecnología poco estudiada, de la que no incontraremos demasiada información, así que si bien hay algunas aplicaciones ya acentadas de esta tecnología,por ejemplo como llave para cerraduras inteligentes o como tarjeta de presentación almacenando un link en su interior que se revela al ser escaneado, hay muchas otras que aún estan por descubrir y que nos ofrecen la posibilidad de crar cosas que hasta ese momento puede que no existiera, esto último sin duda me parece una de las cosas mas exitantes de estos chips.
