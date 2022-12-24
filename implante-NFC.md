@@ -43,5 +43,6 @@ En caso de que después de su instalación se quisiera retirar un implante de es
 
 como ya mencioné anteriormente el modelo de implante que tengo actualmente es el xSIID. Este implante en su interior tiene un chip ISO14443A  NFC type 2 que actua en un rango de frecuencia de 13.56MHz y contiene una memoria de aproximadamente 1 KB de memoria habilitada para escritura del usuario. Además incluye un indicador LED el cual se enciende cuando escaneamos el chip. Esto da un efecto muy vistoso y que te hace sentir un auténtico cyborg
 
-# Aplicaciones
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/7e142a07319a9c97577ae520f98ea12fad5a009c/implante_NFC/video_led_implante.gif)
+
+# Aplicaciones
