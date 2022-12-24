@@ -18,6 +18,15 @@ Hay distintas formas de instalación dependiendo del implante y su tamaño, el m
 # Periodo de recuperación
 
 A pesar de que el procedimiento de instalación es muy poco invasivo, y la herida que genera la aguja es pequeña, no dejamos de estar generandole un daño al cuerpo, el cuál necesitará un periodo de recuperación.
+
 En mi caso justo después de la instalación la zona en la que se encontraba el implante se inchó un poco, esto vino acompañado con un leve dolor sobretodo al realizar movimientos bruscos con la mano. Tanto el dolor como la inchazon fueron desapareciendo a medida que pasaban los días y aproximadamente una semana después de la instalación la zona estaba completamente recuperada. En cuanto a la abertura que deja la aguja en la mano esta tardo un día en cerrarse, no obstante, a día de hoy, aproximadamente un mes después de la instalación todavía conservo una marca en la manos derivada de la herida de la aguja, la cual eventualmente se convertirá en una pequeña cicatriz.
 
 # Riesgos y consecuencias
+
+Como ya dije antes, aunque muy pequeño le estamos generando un daño al cuerpo y además estamos introduciendole un cuerpo extraño y esto siempre conlleva distintos tipos de riegos.
+
+El primer riesgo es que se genere una infección a partir de la herida de la instalación, no obstante si utilizamos los materiales que se nos ofrecen para la instalación al comprar el implante los cuales vienen previamente esterilizados y si realizamos la instalación en un lugar limpio y de manera correcta, el riesgo de infección o de producir una herida grave es mínimo. Además el implante esta hecho de un vidrio especial antialérgico por lo que es muy difícil que el cuerpo lo rechaze
+
+EL segundo riesgo en el que alguien podria pensar sería el riesgo de que el implante se rompiera al darse un golpe, pero debido al tamaño del implante y a la dureza del material del que esta hecho, que esto ocurra es practicamente imposible sin aplicar una cantidad de fuerza mecánica que destroze por completo la mano.
+
+Por último el implante es completamente compatible con escanéres de aeropuertos, yo mismamente he hecho varios viajes con el implate y no he tenido ningún tipo de problema y además también es compatible con esceneres de resonancia magnética, esto no lo he comprobado personalmente ya que no me he realizado ninguna resonancia magnetica recientemente, pero en la página de compra se especifica que no debería haber ningún problema
