@@ -106,7 +106,7 @@ sudo systemctl enable ssh
 
 En adición a esto también tendremos que poner nuestra presentación en modo SlideShow previamente, para que la función gotoNextSlide funcione coreectamente.
 
-** Con todo esto ya estaremos listos para pasar diapositivas como un auténtico Cyborg! **
+**Con todo esto ya estaremos listos para pasar diapositivas como un auténtico Cyborg!**
 
 
 A continuación adjunto algunos videos la aplicación en acción.
