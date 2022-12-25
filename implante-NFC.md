@@ -109,8 +109,6 @@ En adición a esto también tendremos que poner nuestra presentación en modo Sl
 **Con todo esto ya estaremos listos para pasar diapositivas como un auténtico Cyborg!**
 
 
-A continuación adjunto algunos videos la aplicación en acción.
-
 ## xSIID x FPGA
 
 
