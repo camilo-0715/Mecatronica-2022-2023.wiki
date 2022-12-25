@@ -51,9 +51,13 @@ Claramente estamos frente a una tecnología poco estudiada, de la que no incontr
 
 ## controlador de diapositivas
 
-Para la exposición del proyecto de mecatrónica, se podía presentar un power point. Así que se me ocurrió que podría desarollar una aplicación para pasar las diapositivas de la presentación con el móvil y hacer la exposición un poco más vistoza y dinámica. Esta idea fue un éxito y a continuación dejaré un poco de documentación de como funciona la aplicación que desarrolle
+Para la exposición del proyecto de mecatrónica, se podía presentar un power point. Así que se me ocurrió que podría desarollar una aplicación para pasar las diapositivas de la presentación con el móvil y hacer la exposición un poco más vistoza y dinámica. Esta idea acabó siendo todo un éxito y a continuación dejaré un poco de documentación de como funciona.
 
-Primero que nada la aplicación fue diseñada para LibreOffice impres, debido a que es código abierto y te ofrece una API para interaccionar con la aplicación. En un script de python 3 escribí las siguientes líneas de código.
+Para empezar tenemos que explicar como actua el programa, ya que el chip tiene conexión NFC no WIFI ni ninguna otra, por lo que no podemos comunicarnos con nuestro visor de diapositivas directamnete desde nuestro chip. Lo que haremos será introducir un programa en nuestro movil el cuál configuraremos de tal manera que cuando nuestro móvil lea el chip NFC, este ejecute en el ordenador que tenemos la presentación un script a través de ssh el cuál pasará una diapositiva. 
+
+En mi caso mi dispositivo móvil tiene un sistema operativo IOS por lo que esta parte fue muy sencilla. En IOS existen los atajos que son pequeñas acciones que nuestro telefono puede realizar cuando ocurre algún tipo de disparador, este es configurable y podría ser tocar un botón el movil o tocar un icono de la pantalla. En mi caso el disparador será que el móvil escanee mi chip. Además dentro de los atajos existe una acción la cuál precisamente es ejecutar un script a través de ssh, por lo que con poner los datos necesarios para conectarse a mi ordenador y la ruta al script fue suficiente para terminar con la parte del telefono. 
+
+Por otro lado el script que se encarga de pasar la diapositiva es un script de python 3. El script fue diseñado para LibreOffice impres, debido a que es código abierto y te ofrece una API para interaccionar con la aplicación.
 
 ```ruby 
 
@@ -91,7 +95,14 @@ Es importante aclarar que para que este script funcione, el programa LibreOffice
 soffice --impress --accept="socket,host=localhost,port=2002;urp;StarOffice.ServiceManager"
 
 ```
-Al lanzar el LibreOffice de esta manera indicamos que se acepten comunicaciones del localhost mediante sockets, medio el cuál utiliza el script para comunicarse con el programa.
+Al lanzar el LibreOffice de esta manera indicamos que se acepten comunicaciones del localhost mediante sockets, medio el cuál utiliza el script para comunicarse con el programa
+
+Y por supuesto al estar utilizando ssh como medio de comunicación entre el ordenador y el móvil tendremos que habilitar este mismo en nuestro pc, esto se puede hacer ejecutando la siguiente línea de comandos por shell
+```ruby
+
+sudo systemctl enable ssh  
+
+```
 
 Y además también tendremos que poner nuestra presentación en modo SlideShow previamente, para que la función gotoNextSlide funcione coreectamente.
 
