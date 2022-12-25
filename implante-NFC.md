@@ -57,6 +57,12 @@ Para empezar tenemos que explicar como actua el programa, ya que el chip tiene c
 
 En mi caso mi dispositivo móvil tiene un sistema operativo IOS por lo que esta parte fue muy sencilla. En IOS existen los atajos que son pequeñas acciones que nuestro telefono puede realizar cuando ocurre algún tipo de disparador, este es configurable y podría ser tocar un botón el movil o tocar un icono de la pantalla. En mi caso el disparador será que el móvil escanee mi chip. Además dentro de los atajos existe una acción la cuál precisamente es ejecutar un script a través de ssh, por lo que con poner los datos necesarios para conectarse a mi ordenador y la ruta al script fue suficiente para terminar con la parte del telefono. 
 
+
+<a href="url"><img src="https://github.com/camilo-0715/Mecatronica-2022-2023/blob/7bfda8611934393f22256d99bbf99f91c3003ece/implante_NFC/multimedia/foto_automatizacion.jpeg" align="left" height="600" width="360"></a>
+<a href="url"><img src="https://github.com/camilo-0715/Mecatronica-2022-2023/blob/7bfda8611934393f22256d99bbf99f91c3003ece/implante_NFC/multimedia/foto_script.jpeg" align="center" height="600" width="360"></a>
+
+
+
 Por otro lado el script que se encarga de pasar la diapositiva es un script de python 3. El script fue diseñado para LibreOffice impres, debido a que es código abierto y te ofrece una API para interaccionar con la aplicación.
 
 ```ruby 
