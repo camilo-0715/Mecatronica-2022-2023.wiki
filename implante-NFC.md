@@ -93,7 +93,11 @@ soffice --impress --accept="socket,host=localhost,port=2002;urp;StarOffice.Servi
 ```
 Al lanzar el LibreOffice de esta manera indicamos que se acepten comunicaciones del localhost mediante sockets, medio el cuál utiliza el script para comunicarse con el programa.
 
-Y además también tendremos que poner nuestra presentación en modo SlideShow previamente, para que la función gotoNextSlide funcione.
+Y además también tendremos que poner nuestra presentación en modo SlideShow previamente, para que la función gotoNextSlide funcione coreectamente.
+
+A continuación adjunto algunos videos de la ejecución de este programa.
+
+## xSIID x FPGA
 
 
 
