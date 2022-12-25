@@ -82,3 +82,20 @@ controller.gotoNextSlide()
 
 ```
 
+Como vemos creamos un objeto resolver con la librería uno, luego nos conectamos con libre office y creamos un model con el que podemos controlar esta aplicación. Posteriormente utilizamos la API que se specifica en la documentación de [LibreOffice](https://api.libreoffice.org/) accedemos a la presentación, creamos un objeto Presentation.Controller y finalmente pasamos a la siguiente diapositiva con la función gotoNextSlide.
+
+Es importante aclarar que para que este script funcione, el programa LibreOffice impress debe ser lanzado de la siguiente manera en una shell
+
+```ruby
+
+soffice --impress --accept="socket,host=localhost,port=2002;urp;StarOffice.ServiceManager"
+
+```
+Al lanzar el LibreOffice de esta manera indicamos que se acepten comunicaciones del localhost mediante sockets, medio el cuál utiliza el script para comunicarse con el programa.
+
+Y además también tendremos que poner nuestra presentación en modo SlideShow previamente, para que la función gotoNextSlide funcione.
+
+
+
+
+
