@@ -47,4 +47,38 @@ como ya mencioné anteriormente el modelo de implante que tengo actualmente es e
 
 # Aplicaciones
 
-Claramente estamos frente a una tecnología poco estudiada, de la que no incontraremos demasiada información, así que si bien hay algunas aplicaciones ya acentadas de esta tecnología,por ejemplo como llave para cerraduras inteligentes o como tarjeta de presentación almacenando un link en su interior que se revela al ser escaneado, hay muchas otras que aún estan por descubrir y que nos ofrecen la posibilidad de crar cosas que hasta ese momento puede que no existiera, esto último sin duda me parece una de las cosas mas exitantes de estos chips.
+Claramente estamos frente a una tecnología poco estudiada, de la que no incontraremos demasiada información, así que si bien hay algunas aplicaciones ya acentadas de esta tecnología,por ejemplo como llave para cerraduras inteligentes o como tarjeta de presentación almacenando un link en su interior que se revela al ser escaneado, hay muchas otras que aún estan por descubrir y que nos ofrecen la posibilidad de crear cosas que hasta ese momento puede que no existiera, esto último sin duda me parece una de las cosas mas exitantes de estos chips.
+
+## controlador de diapositivas
+
+Para la exposición del proyecto de mecatrónica, se podía presentar un power point. Así que se me ocurrió que podría desarollar una aplicación para pasar las diapositivas de la presentación con el móvil y hacer la exposición un poco más vistoza y dinámica. Esta idea fue un éxito y a continuación dejaré un poco de documentación de como funciona la aplicación que desarrolle
+
+Primero que nada la aplicación fue diseñada para LibreOffice impres, debido a que es código abierto y te ofrece una API para interaccionar con la aplicación. En un script de python 3 escribí las siguientes líneas de código.
+
+```ruby 
+
+import socket  
+import uno
+
+# get the uno component context from the PyUNO runtime
+localContext = uno.getComponentContext()
+
+# create the UnoUrlResolver
+resolver = localContext.ServiceManager.createInstanceWithContext("com.sun.star.bridge.UnoUrlResolver", localContext )
+
+# connect to the running office
+ctx = resolver.resolve( "uno:socket,host=localhost,port=2002;urp;StarOffice.ComponentContext" )
+smgr = ctx.ServiceManager
+
+# get the central desktop object
+desktop = smgr.createInstanceWithContext( "com.sun.star.frame.Desktop",ctx)
+
+# access the current writer document
+model = desktop.getCurrentComponent()
+
+Presentation = model.Presentation
+controller = Presentation.Controller
+controller.gotoNextSlide()
+
+```
+
