@@ -114,6 +114,7 @@ En adición a esto también tendremos que poner nuestra presentación en modo Sl
 
 **Con todo esto ya estaremos listos para pasar diapositivas como un auténtico Cyborg!**
 
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/1eb29c6d1137b78b6515a3d4b33e1e0b2bc9557b/implante_NFC/multimedia/pasar_siapositivas_AdobeExpress.gif)
 
 ## xSIID x FPGA
 
