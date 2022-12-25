@@ -118,7 +118,7 @@ En adición a esto también tendremos que poner nuestra presentación en modo Sl
 
 ## xSIID x FPGA
 
+Ya centrandonos un poco más en la asignatura, en mi tiempo de trabajo individual, decidí mezclar un poco el mundo de las FPGA con el de los implantes NFC así que con un pequeño módulo de antena NFC programé unos cuantos programas usando icestudio que funcionaran escaneando mi xSIID
 
-
-
+### Encendiendo un LED
 
