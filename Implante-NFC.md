@@ -126,7 +126,7 @@ La segunda opción era acceder al código fuente de la librería de Arduino y cr
 
 Para solucionar este problema decidí hacer lo siguiente. Primero Conectar la antena a una placa Arduino y utilizar las librerías que comente antes para que esta funcioné correctamente, en esta placa sea realizaría toda la lógica de la detección de tags NFC. A continuación  mediante comunicación Serial la placa Arduino le transmitirá los datos del chip NFC detectado a la FPGA y finalmente esta se encargará de procesar los datos del tag NFC y actuar en consecuencia
 
-### Encendiendo un LED
+### Encender un LED
 
 
 ### Tocar una melodía
