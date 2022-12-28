@@ -118,15 +118,15 @@ En adición a esto también tendremos que poner nuestra presentación en modo Sl
 
 ## xSIID x FPGA
 
-Ya centrandonos un poco más en la asignatura, en mi tiempo de trabajo individual, decidí intentar mezclar un poco el mundo de las FPGA con el de los implantes NFC realizando algunos programas sencillos, no obstante, esta tarea resultó ser mucho más difícil de lo esperado.
-
-EL principal problema fue que no tenía ninguna antena NFC que se pudiera usar directamente en la FPGA. La antena que yo tenía era una que había usado en otros proyectos con el chip en Arduino, sin embargo en aquellas ocasiones para utilizar la antena usaba una librería propia facilitada por el fabricante, pero en la FPGA evidentemente utilizar estas librerías no era un posibilidad por lo que la antena no servía en la FPGA directamente. Para solucionar este problema había dos opciones.
+Ya centrandonos un poco más en la asignatura, en mi tiempo de trabajo individual, decidí intentar mezclar un poco el mundo de las FPGA con el de los implantes NFC realizando algunos programas sencillos, no obstante, esta tarea resultó ser mucho más difícil de lo esperado. EL principal problema fue que no tenía ninguna antena NFC que se pudiera usar directamente en la FPGA. La antena que yo tenía era una que había usado en otros proyectos con el chip en Arduino, sin embargo en aquellas ocasiones para utilizar la antena usaba una librería propia facilitada por el fabricante, pero en la FPGA evidentemente utilizar estas librerías no era un posibilidad por lo que la antena no servía en la FPGA directamente. Para solucionar este problema había dos opciones.
 
 La primera era comprar una antena NFC especial para ser usada en una FPGA la cual no necesitara de librerías para funcionar, sin embargo, no encontré ninguna antena de estas características en ninguna tienda física ni en internet.
 
 La segunda opción era acceder al código fuente de la librería de Arduino y crear una colección de Icesudio a partir de ese código la cuál me permitiera hacer funcionar la antena en la FPGA. El problema era que esta tarea me hubiera tomado demasiado tiempo del cuál debido a otras asignaturas de la universidad y exámenes lamentablemente no disponía.
 
+Para solucionar este problema decidí hacer lo siguiente. Primero Conectar la antena a una placa Arduino y utilizar las librerías que comente antes para que esta funcioné correctamente, en esta placa sea realizaría toda la lógica de la detección de tags NFC. A continuación  mediante comunicación Serial la placa Arduino le transmitirá los datos del chip NFC detectado a la FPGA y finalmente esta se encargará de procesar los datos del tag NFC y actuar en consecuencia
+
 ### Encendiendo un LED
 
-Mi primera idea fue hacer un programa sencillo que enciendera un LED de la FPGA al escanear mi implante NFC, sin embargo,  
 
+### Tocar una melodía
