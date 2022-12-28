@@ -124,7 +124,7 @@ La primera era comprar una antena NFC especial para ser usada en una FPGA la cua
 
 La segunda opción era acceder al código fuente de la librería de Arduino y crear una colección de Icesudio a partir de ese código la cuál me permitiera hacer funcionar la antena en la FPGA. El problema era que esta tarea me hubiera tomado demasiado tiempo del cuál debido a otras asignaturas de la universidad y exámenes lamentablemente no disponía.
 
-Para solucionar este problema decidí hacer lo siguiente. Primero Conectar la antena a una placa Arduino y utilizar las librerías que comente antes para que esta funcioné correctamente, en esta placa sea realizaría toda la lógica de la detección de tags NFC. A continuación  mediante comunicación Serial la placa Arduino le transmitirá los datos del chip NFC detectado a la FPGA y finalmente esta se encargará de procesar los datos del tag NFC y actuar en consecuencia
+Para solucionar este problema decidí hacer lo siguiente. Primero Conectar la antena a una placa Arduino y utilizar las librerías que comente antes para que esta funcioné correctamente, en esta placa sea realizaría toda la lógica de la detección de tags NFC a continuación  mediante comunicación Serial la placa Arduino le transmitirá los datos del chip NFC detectado a la FPGA y finalmente esta se encargará de procesar los datos del tag recibidos y actuar según el programa que hayamos cargado en la placa.
 
 ### Encender un LED
 
