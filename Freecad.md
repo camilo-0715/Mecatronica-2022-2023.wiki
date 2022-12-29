@@ -215,4 +215,6 @@ Para finalizar y despues de muchas horas de impresión 3D voy a dejar unas image
 
 ![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/eb74f35c9a2fa74898b0a46221678b00e65927cc/FreeCad/modelo_zero_bot/multimedia_zero_bot/WhatsApp%20Video%202022-12-23%20at%2016.34.54.mp4)
 Y a continuación dejo un video que he subido a mis redes sociales personales, en el que aparece tanto de este robot como del otro que constituía el proyecto de mi compañero y mío. En el se ven los dos robots en acción
+
+
 [LINK AL VIDEO](https://www.tiktok.com/@j.camilo_cs/video/7181134014114172166?_t=8YadTYMD3EU&_r=1)
