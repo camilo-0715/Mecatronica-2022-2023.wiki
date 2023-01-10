@@ -4,7 +4,7 @@ Mi nombre es Juan Camilo Carmona Sanchez soy un estudiante de último curso de l
 
 <a href="url"><img src="https://user-images.githubusercontent.com/78978326/211638479-7575e37f-e0fb-442e-a916-8f86ce1c0417.png" align="center" height="400" width="600"></a>
 
-Toda mi vida he sido un entusiasta de la Robótica y la Biología y como no podía ser de otra manera también de la biorobótica, la biomecánica y el biohacking campos a los que espero poder dedicar mi vida una vez termine la carrera. Me considero una persona transhumanista a la que le encata aprender y resolver todo tipo de retos.
+Toda mi vida he sido un entusiasta tanto de la Robótica como de la Biología y en consecuencia también de la biorobótica, la biomecánica y el biohacking campos a los que espero poder dedicar mi vida una vez termine la carrera. Me considero una persona transhumanista a la que le encata aprender y resolver todo tipo de retos.
 
 Cuando tengo un poco de tiempo libre suelo realizar proyectos de las cosas que me gustan y los cuelgo en mis redes sociales las cuales dejo aquí abajo por si quereis echarle un vistazo.
 
