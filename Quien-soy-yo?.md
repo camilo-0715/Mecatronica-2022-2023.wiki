@@ -2,8 +2,7 @@
 
 Mi nombre es Juan Camilo Carmona Sanchez soy un estudiante de último curso de la carrera de ingeniería robótica software en la universidad Rey Juan Carlos en Madrid. 
 
-![image](https://user-images.githubusercontent.com/78978326/211632565-d0d90315-cafd-4f08-b167-7282bc3be6c7.png)
-
+<a href="url"><img src="https://user-images.githubusercontent.com/78978326/211638479-7575e37f-e0fb-442e-a916-8f86ce1c0417.png" align="center" height="400" width="600"></a>
 
 Toda mi vida he sido un entusiasta de la Robótica y la Biología y como no podía ser de otra manera también de la biorobótica, la biomecánica y el biohacking campos a los que espero poder dedicar mi vida una vez termine la carrera. Me considero una persona transhumanista a la que le encata aprender y resolver todo tipo de retos.
 
