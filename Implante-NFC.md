@@ -131,4 +131,4 @@ Con este método conseguí establecer una comunicación entre la FPGA y el modul
 ### Encender un LED
 Para proba el método de comunicación mencionado anteriormente, decidí crear un programa simple en el que la detectar el implante de mi mano, la FPGA encendiera todos los LEDs. El código de la FPGA es muy secillo, parecido a lo visto en clase, conectamos un bloque esclavo SPI a los pines adecuados por su entrada y por su salida a todos los LEDs de la FPGA. A continuación adjunto un pequeño video demostración en formato GIF el cuál tambien esta subido en esta [publicación](https://twitter.com/j_camilo_cs/status/1612217571331215361?s=20&t=Ax0iMbJip0wu0Sj6oMp7Tg) de twitter con mayor calidad.
 
-
+![](https://github.com/camilo-0715/Mecatronica-2022-2023/blob/39a264d7fa891e52dfa176dbea1309994ba02b48/implante_NFC/FPGA/multimedia/FPGA_y_xsIID.gif)
