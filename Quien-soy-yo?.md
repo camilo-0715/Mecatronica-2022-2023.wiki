@@ -10,4 +10,4 @@ Cuando tengo un poco de tiempo libre suelo realizar proyectos de las cosas que m
 
 Mi último proyecto y probablemente el más interesnate hasta ahora fue implantarme un chip NFC en la mano izquierda con el que puedo hacer todo tipo de cosas chulas. Así que si quieres ver un poco como es echales un vistazo a los links de abajo.
 
-[Instagram ](https://www.instagram.com/j.camilo.cs/)   [Twitter](https://twitter.com/j_camilo_cs)    [TikTok](https://www.tiktok.com/@j.camilo_cs)
+[Instagram ](https://www.instagram.com/j.camilo.cs/)                           [Twitter](https://twitter.com/j_camilo_cs)                                                       [TikTok](https://www.tiktok.com/@j.camilo_cs)
