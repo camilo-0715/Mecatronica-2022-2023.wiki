@@ -1,6 +1,6 @@
 ``
 ***
-### Primeras dos sesiones de prácticas
+### Markdown y github
 ***
 En las dos primeras sesiones de esta asignatura hicimos un repaso general de github, como controlarlo con el vscode, como editar la wiki para crear esta misma documentación que estoy escribiendo etc.
 
