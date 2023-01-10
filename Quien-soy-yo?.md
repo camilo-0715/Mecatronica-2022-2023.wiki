@@ -1,0 +1,3 @@
+### Presentación
+
+Mi nombre es Juan Camilo Carmona Sanchez soy un estudiante de último curso de la carrera de ingeniería robótica software en la universidad Rey Juan Carlos en Madrid. Toda mi vida he sido un entusiasta de dos cosas: La róbotica y la biología y como no podía ser de otra manera también de la biorobótica, la biomecánica y el biohacking campos  en los que espero poder trabajar en un futuro
